@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ota{
+    display: flex;
+}
+.bola{
+    max-width: 100px;
+    width: 100%;
+    height: 100px;
+    background-color: yellow;
+    border: 3px solid burlywood;
+}
+@media(max-width:1300px){
+    .bola{
+        background-color: black;
+    }
+}
+@media(max-width:1000px){
+    .bola{
+        background-color: red;
+    }
+    .ota{
+        flex-wrap: wrap;
+    }
+}
+@media(max-width:600px){
+    .bola{
+        border-radius: 50%;
+    }
+}
